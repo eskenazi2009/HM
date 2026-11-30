@@ -1007,7 +1007,15 @@ export const OPCIONES = [
   },
   {
     city: 'Auckland (10–12 dic)',
-    comer: { cafe: [], brunch: [], almuerzo: [], cena: [], bar: [] },
+    comer: {
+      cafe: [],
+      brunch: [
+        { name: 'Juice Up', note: 'Bowls de açaí, jugos y smoothies; cadena local con sedes en Newmarket y Parnell, más para llevar que para sentarse.' },
+      ],
+      almuerzo: [],
+      cena: [],
+      bar: [],
+    },
     actividades: [
       { name: 'Mount Eden (Maungawhau)', note: 'Volcán con cráter y vista 360° de la ciudad; gratis, el último tramo es a pie, ideal al atardecer.' },
     ],
