@@ -1154,6 +1154,12 @@ export const FAVORITOS = [
     ],
   },
   {
+    city: 'Auckland',
+    items: [
+      { name: 'Masu · 10/10', note: 'Japonés de parrilla robata y sushi.' },
+    ],
+  },
+  {
     city: 'Waiheke Island',
     items: [
       { name: 'Casita Miro', note: 'Viñedo. Nos gustaron el Summer Aphrodisiac y el Miro.' },
