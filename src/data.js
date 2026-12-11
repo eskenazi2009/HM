@@ -1140,4 +1140,12 @@ export const FAVORITOS = [
       { name: 'La Belle Bistro & Bakery · Camps Bay · 10/10', note: 'Brunch frente a la playa de Camps Bay. Buena comida y buena vista.' },
     ],
   },
+  {
+    city: 'Waiheke Island',
+    items: [
+      { name: 'Casita Miro', note: 'Viñedo. Nos gustaron el Summer Aphrodisiac y el Miro.' },
+      { name: 'Batch Winery', note: 'Viñedo. Nos gustaron el Chardonnay y el Waiheke Blend 2022.' },
+      { name: 'Mudbrick Winery', note: 'Viñedo. Nos gustó el rosé.' },
+    ],
+  },
 ]
