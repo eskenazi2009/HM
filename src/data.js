@@ -1026,7 +1026,7 @@ export const OPCIONES = [
       cafe: [],
       brunch: [
         { name: 'Parc Coffee', note: 'Ventanita de café de especialidad frente al parque y junto al lago; es para llevar, no para sentarse.' },
-        { name: 'AVC', note: 'De la lista de ustedes; no encontré datos, confirmar dirección y horario.' },
+        { name: 'Arts Village Cafe (AVC)', note: 'Café de brunch en una casita con terraza soleada, dentro de The Arts Village junto a Government Gardens; confirmar horario.' },
       ],
       almuerzo: [],
       cena: [],
