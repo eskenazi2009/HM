@@ -1020,7 +1020,20 @@ export const OPCIONES = [
       { name: 'Mount Eden (Maungawhau)', note: 'Volcán con cráter y vista 360° de la ciudad; gratis, el último tramo es a pie, ideal al atardecer.' },
     ],
   },
-  { city: 'Rotorua (12–15 dic)', comer: { cafe: [], brunch: [], almuerzo: [], cena: [], bar: [] }, actividades: [] },
+  {
+    city: 'Rotorua (12–15 dic)',
+    comer: {
+      cafe: [],
+      brunch: [
+        { name: 'Parc Coffee', note: 'Ventanita de café de especialidad frente al parque y junto al lago; es para llevar, no para sentarse.' },
+        { name: 'AVC', note: 'De la lista de ustedes; no encontré datos, confirmar dirección y horario.' },
+      ],
+      almuerzo: [],
+      cena: [],
+      bar: [],
+    },
+    actividades: [],
+  },
   {
     city: 'Queenstown (15–21 dic)',
     comer: {
