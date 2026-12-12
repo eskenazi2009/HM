@@ -258,6 +258,14 @@ function Modal({ activity, onClose }) {
             <div className="modal-body-text">{activity.description}</div>
           </div>
         )}
+        {activity.mapLink && (
+          <div className="modal-section">
+            <div className="modal-section-label">Cómo llegar</div>
+            <a className="modal-reserva" href={activity.mapLink} target="_blank" rel="noopener noreferrer">
+              Abrir en Google Maps
+            </a>
+          </div>
+        )}
         {activity.link && (
           <div className="modal-section">
             <div className="modal-section-label">Reserva</div>

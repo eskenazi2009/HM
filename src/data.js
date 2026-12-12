@@ -418,6 +418,7 @@ export const DAYS = [
         name: 'Mt Kakaramea (Rainbow Mountain) Summit Track',
         operator: 'Sendero DOC · gratuito',
         meetingTime: '2:00 p.m.', meetingPlace: 'Rainbow Mountain car park (SH5, Waiotapu)', startEnd: '~3 h ida y vuelta',
+        mapLink: 'https://maps.app.goo.gl/xwuPYLUKqY9Ra9zdA',
         description: 'Caminata a la cumbre del Mt Kakaramea (Rainbow Mountain) a las 2:00 p.m., con vistas de los lagos cráter y la zona geotérmica. Dura ~3 horas; el trailhead está sobre la SH5 en Waiotapu, a ~30 minutos en carro al sur de Rotorua. Sendero gratuito del DOC, no requiere reserva.',
       },
       {
