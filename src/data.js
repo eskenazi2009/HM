@@ -407,6 +407,7 @@ export const DAYS = [
         name: 'Jet Ski to Sacred Hot Pools on Lake Rotorua (Tandem)',
         operator: 'Reservado',
         meetingTime: '9:00 a.m.', meetingPlace: 'Lake Rotoiti – Okawa Bay Boat Ramp', startEnd: '',
+        mapLink: 'https://goo.gl/maps/5hx6RkK18pT5Crbw7',
         description: 'Jet ski en tándem hacia las Sacred Hot Pools. El punto de encuentro (Lake Rotoiti – Okawa Bay Boat Ramp) está a aproximadamente 25 minutos en carro del hotel.',
       },
       {
