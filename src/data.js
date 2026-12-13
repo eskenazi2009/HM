@@ -1069,6 +1069,8 @@ export const OPCIONES = [
       { name: 'Tour en caballo · LightHorse Adventures', note: 'Cabalgatas en el valle de Glenorchy, a ~1 h; se reserva en línea y se necesita carro.' },
       { name: 'Sauna u Onsen Hot Pools', note: 'Piscinas privadas de cedro con vista a los Alpes; se llena con mucha anticipación.' },
       { name: 'Sawpit Gully Trail (Arrowtown) · plan B de Lower Wye Creek', note: 'Circuito de ~3 h con subida constante en Arrowtown; plan B si Lower Wye Creek está cerrado.', link: 'https://www.queenstownnz.co.nz/listing/sawpit-gully-trail/2040/' },
+      { name: 'Lake Alta Hike (The Remarkables)', note: 'Lago alpino a ~1.5 h ida y vuelta; ~45 min manejando por camino de montaña.' },
+      { name: 'Ben Lomond Saddle', note: 'Subida de 3–4 h ida y vuelta con la mejor vista cerca del pueblo; sale de la góndola.' },
     ],
   },
   {
