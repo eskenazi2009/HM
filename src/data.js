@@ -502,10 +502,10 @@ export const DAYS = [
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
-        name: 'Actividad por definir',
-        actionBadge: 'Por definir',
-        meetingTime: 'Mañana', meetingPlace: '', startEnd: '',
-        description: 'Mañana libre por definir, antes del Nevis de la 1:20 p.m. Opciones cercanas: Onsen Hot Pools (tina privada de 60 min sobre el cañón del Shotover), Ziptrek Ecotours (~3 h de tirolesas en el bosque, sale del centro) o la caminata de Queenstown Hill (2–3 h desde el pueblo).',
+        name: 'Hike — Jack\'s Point Track',
+        operator: 'Sendero gratuito',
+        meetingTime: '~8:00 a.m.', meetingPlace: 'Jack\'s Point (SH6, ~20 min al sur de Queenstown)', startEnd: '~3–4 h',
+        description: 'Caminata por la orilla del lago Wakatipu con vista a The Remarkables, ~3–4 horas. Queda a ~20 min en carro del hotel; ese día no hay carro de alquiler, así que ir en taxi o Uber. Empezar a las 8:00 a.m. para estar de vuelta en el centro hacia las 12:30 p.m., con tiempo de almorzar algo antes del Nevis de la 1:20 p.m. Llevar agua y calzado de trail.',
       },
       {
         name: 'Nevis Bungy & Swing Combo',
@@ -944,7 +944,6 @@ export const TODO = [
     items: [
       'Confirmar con Viviana la hora del tour de Milford Sound (18 dic)',
       'Reservar Nevis Bungy & Swing — 1:20 p.m. (16 dic)',
-      'Definir actividad de la mañana del 16 dic',
       'Definir actividad de la mañana del 18 dic',
       'Reservar NZONE Skydive — mañana (17 dic)',
       'Reservar Lake Wakatipu cruise 2:00 p.m. (20 dic)',
