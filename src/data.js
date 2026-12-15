@@ -548,22 +548,23 @@ export const DAYS = [
   },
   {
     month: 'DIC', num: '18', dow: 'Vie',
-    port: 'Milford Sound', type: 'adventure', typeLabel: 'Fiordos',
-    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.02487,168.74103&travelmode=driving',
+    port: 'Queenstown', type: 'adventure', typeLabel: 'Jet boat & sauna',
+    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03115,168.65901&waypoints=-44.98713,168.67137&travelmode=driving',
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
         name: 'Actividad por definir',
         actionBadge: 'Por definir',
-        meetingTime: 'Mañana', meetingPlace: '', startEnd: '',
-        description: 'Mañana libre por definir, antes del pickup de las 12:10 p.m. Opciones cercanas: Onsen Hot Pools (tina privada de 60 min sobre el cañón del Shotover), Ziptrek Ecotours (~3 h de tirolesas en el bosque, sale del centro) o la caminata de Queenstown Hill (2–3 h desde el pueblo).',
+        meetingTime: 'Por definir', meetingPlace: '', startEnd: '',
+        description: 'Tiempo libre por definir, según la hora que quede el Shotover Jet. Opciones cercanas: Onsen Hot Pools (tina privada de 60 min sobre el cañón del Shotover), Ziptrek Ecotours (~3 h de tirolesas en el bosque, sale del centro) o la caminata de Queenstown Hill (2–3 h desde el pueblo).',
       },
       {
-        name: 'Milford Sound Flight and Cruise Tour',
-        operator: 'True South Flights · Reservado',
-        actionBadge: 'Confirmar hora',
-        meetingTime: '12:10 p.m.', meetingPlace: 'Pickup en el Sofitel Queenstown', startEnd: 'Tour 1:00 p.m. · ~4 h 30 min',
-        description: 'Vuelo escénico de ida y vuelta entre Queenstown y Milford Sound más el crucero por el fiordo, a la 1:00 p.m. (~4 h 30 min). Pickup en el hotel a las 12:10 p.m. Operado por True South Flights desde su base en Frankton (Bldg 8, Suite 1B / 12 Hawthorne Drive). Confirmación 1833845847 · referencia BR-1451827093.',
+        name: 'Shotover River Extreme Jet Boat Ride',
+        operator: 'Viator · Shotover Jet + transporte',
+        actionBadge: 'Pendiente',
+        meetingTime: 'Hora por confirmar', meetingPlace: 'The Station Building, Duke Street (check-in 45 min antes)', startEnd: 'Paseo de 25 min',
+        description: 'Pendiente: falta cambiar la reserva del 20 al 18 de diciembre y confirmar la hora. Jet boat por el cañón del río Shotover. El paseo dura 25 minutos y el check-in es 45 minutos antes en The Station Building, de donde sale el shuttle a la base en Arthurs Point. Confirmación 1833839411 · referencia BR-1451820557. Ojo: el sauna es a las 5:45 p.m.',
+        link: 'https://www.viator.com/tours/Queenstown/Shotover-River-Extreme-Jet-Boat-Ride-from-Queenstown/d407-5626SHOTOVER?pid=P00001955&uid=U00767249&mcid=58086&currency=USD',
       },
       {
         name: 'Sauna privado — Watershed Saunas',
@@ -667,21 +668,20 @@ export const DAYS = [
   },
   {
     month: 'DIC', num: '20', dow: 'Dom',
-    port: 'Queenstown', type: 'adventure', typeLabel: 'Jet boat & lago',
-    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03247,168.65918&waypoints=-44.98713,168.67137&travelmode=driving',
+    port: 'Milford Sound', type: 'adventure', typeLabel: 'Fiordos & lago',
+    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03247,168.65918&waypoints=-45.02487,168.74103&travelmode=driving',
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
-        name: 'Shotover River Extreme Jet Boat Ride',
-        operator: 'Viator · Shotover Jet + transporte · Reservado',
-        meetingTime: '10:00 a.m.', meetingPlace: 'The Station Building, Duke Street (check-in 9:15 a.m.)', startEnd: 'Paseo de 25 min · 10:00 – 10:25 a.m.',
-        description: 'Jet boat por el cañón del río Shotover. El paseo en sí dura solo 25 minutos (10:00 a 10:25 a.m.), pero el check-in es 45 minutos antes — a las 9:15 a.m. — en The Station Building, de donde sale el shuttle a la base en Arthurs Point. Confirmación 1833839411 · referencia BR-1451820557. Con el traslado de regreso estarían de vuelta en el centro antes del mediodía.',
-        link: 'https://www.viator.com/tours/Queenstown/Shotover-River-Extreme-Jet-Boat-Ride-from-Queenstown/d407-5626SHOTOVER?pid=P00001955&uid=U00767249&mcid=58086&currency=USD',
+        name: 'Milford Sound Flight and Cruise Tour',
+        operator: 'True South Flights · Reservado',
+        meetingTime: '8:00 a.m.', meetingPlace: 'True South Flights, 12 Hawthorne Drive, Frankton', startEnd: 'Hasta ~12:30 p.m. · ~4 h 30 min',
+        description: 'Vuelo escénico de ida y vuelta entre Queenstown y Milford Sound más el crucero por el fiordo, confirmado para las 8:00 a.m. (~4 h 30 min, hasta ~12:30 p.m.). La hora de pickup en el hotel no está confirmada: revisarla en la confirmación. Operado por True South Flights desde su base en Frankton (Bldg 8, Suite 1B / 12 Hawthorne Drive). Confirmación 1833845847 · referencia BR-1451827093.',
       },
       {
         name: 'Almuerzo', travel: true,
-        meetingTime: '~11:30 a.m.', meetingPlace: 'Centro de Queenstown', startEnd: '',
-        description: 'Almuerzo al volver del jet boat. Como el paseo termina 10:25 a.m., queda bastante tiempo libre antes del crucero de las 2:00 p.m.',
+        meetingTime: '~1:00 p.m.', meetingPlace: 'Centro de Queenstown', startEnd: '',
+        description: 'Almuerzo rápido al volver de Milford Sound (~12:30 p.m. en Frankton), antes del crucero de las 2:00 p.m.',
       },
       {
         name: 'Lake Wakatipu Scenic Cruise (90 min)',
@@ -942,9 +942,9 @@ export const TODO = [
   {
     city: 'Queenstown',
     items: [
-      'Confirmar con Viviana la hora del tour de Milford Sound (18 dic)',
+      'Cambiar el Shotover Jet del 20 al 18 dic y confirmar la hora',
       'Reservar Nevis Bungy & Swing — 1:20 p.m. (16 dic)',
-      'Definir actividad de la mañana del 18 dic',
+      'Definir tiempo libre del 18 dic',
       'Reservar NZONE Skydive — mañana (17 dic)',
       'Reservar Lake Wakatipu cruise 2:00 p.m. (20 dic)',
       'Confirmar vuelo Auckland → Queenstown (15 dic)',
