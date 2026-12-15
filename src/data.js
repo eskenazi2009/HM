@@ -502,16 +502,16 @@ export const DAYS = [
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
-        name: 'Milford Sound Flight and Cruise Tour',
-        operator: 'True South Flights · Reservado',
-        meetingTime: '8:00 a.m.', meetingPlace: 'True South Flights, 12 Hawthorne Drive, Frankton', startEnd: 'Hasta 12:30 p.m. · 4 h 30 min',
-        description: 'Vuelo escénico de ida y vuelta entre Queenstown y Milford Sound más el crucero por el fiordo, de 8:00 a.m. a 12:30 p.m. Operado por True South Flights desde su base en Frankton (Bldg 8, Suite 1B / 12 Hawthorne Drive). Confirmación 1833845847 · referencia BR-1451827093. Ofrecen pickup desde Queenstown pero el itinerario oficial no indica la hora: hay que confirmarla.',
-      },
-      {
         name: 'Actividad por definir',
         actionBadge: 'Por definir',
-        meetingTime: 'Tarde', meetingPlace: '', startEnd: '',
-        description: 'Tarde libre por definir. Al volver del vuelo alrededor del mediodía queda toda la tarde disponible. Opciones cercanas: Onsen Hot Pools (tina privada de 60 min sobre el cañón del Shotover), Ziptrek Ecotours (~3 h de tirolesas en el bosque, sale del centro) o la caminata de Queenstown Hill (2–3 h desde el pueblo).',
+        meetingTime: 'Mañana', meetingPlace: '', startEnd: '',
+        description: 'Mañana libre por definir, antes del pickup de las 12:10 p.m. Opciones cercanas: Onsen Hot Pools (tina privada de 60 min sobre el cañón del Shotover), Ziptrek Ecotours (~3 h de tirolesas en el bosque, sale del centro) o la caminata de Queenstown Hill (2–3 h desde el pueblo).',
+      },
+      {
+        name: 'Milford Sound Flight and Cruise Tour',
+        operator: 'True South Flights · Reservado',
+        meetingTime: '12:10 p.m.', meetingPlace: 'Pickup en el Sofitel Queenstown', startEnd: 'Tour 1:00 p.m. · ~4 h 30 min',
+        description: 'Vuelo escénico de ida y vuelta entre Queenstown y Milford Sound más el crucero por el fiordo, a la 1:00 p.m. (~4 h 30 min). Pickup en el hotel a las 12:10 p.m. Operado por True South Flights desde su base en Frankton (Bldg 8, Suite 1B / 12 Hawthorne Drive). Confirmación 1833845847 · referencia BR-1451827093.',
       },
     ],
     notes: 'Noche en Sofitel Queenstown Hotel & Spa.',
@@ -941,7 +941,7 @@ export const TODO = [
   {
     city: 'Queenstown',
     items: [
-      'Confirmar con Viviana el tour de Milford Sound — 8:00 a.m. (16 dic)',
+      'Confirmar con Viviana el tour de Milford Sound — 1:00 p.m., pickup 12:10 p.m. (16 dic)',
       'Reservar Nevis Bungy & Swing — salida 8:40 a.m. (18 dic)',
       'Definir actividad de la tarde del 16 dic',
       'Definir actividad de la tarde del 18 dic',
