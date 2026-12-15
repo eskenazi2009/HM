@@ -555,15 +555,14 @@ export const DAYS = [
       {
         name: 'Actividad por definir',
         actionBadge: 'Por definir',
-        meetingTime: 'Por definir', meetingPlace: '', startEnd: '',
-        description: 'Tiempo libre por definir, según la hora que quede el Shotover Jet. Opciones cercanas: Onsen Hot Pools (tina privada de 60 min sobre el cañón del Shotover), Ziptrek Ecotours (~3 h de tirolesas en el bosque, sale del centro) o la caminata de Queenstown Hill (2–3 h desde el pueblo).',
+        meetingTime: 'Mañana', meetingPlace: '', startEnd: '',
+        description: 'Mañana y mediodía libres por definir, antes de salir al Shotover Jet a las ~3:00 p.m. Opciones cercanas: Onsen Hot Pools (tina privada de 60 min sobre el cañón del Shotover), Ziptrek Ecotours (~3 h de tirolesas en el bosque, sale del centro) o la caminata de Queenstown Hill (2–3 h desde el pueblo).',
       },
       {
         name: 'Shotover River Extreme Jet Boat Ride',
-        operator: 'Viator · Shotover Jet + transporte',
-        actionBadge: 'Pendiente',
-        meetingTime: 'Hora por confirmar', meetingPlace: 'The Station Building, Duke Street (check-in 45 min antes)', startEnd: 'Paseo de 25 min',
-        description: 'Pendiente: falta cambiar la reserva del 20 al 18 de diciembre y confirmar la hora. Jet boat por el cañón del río Shotover. El paseo dura 25 minutos y el check-in es 45 minutos antes en The Station Building, de donde sale el shuttle a la base en Arthurs Point. Confirmación 1833839411 · referencia BR-1451820557. Ojo: el sauna es a las 5:45 p.m.',
+        operator: 'Shotover Jet · Reservado',
+        meetingTime: '3:45 p.m.', meetingPlace: 'Base de Shotover Jet, Arthurs Point (llegar en Uber 3:15 p.m.)', startEnd: 'Paseo de 25 min · hasta ~4:10 p.m.',
+        description: 'Confirmado para las 3:45 p.m. Jet boat por el cañón del río Shotover; el paseo dura 25 minutos. Llegar en Uber 30 minutos antes, a las 3:15 p.m., a la base de Shotover Jet en Arthurs Point (~10–15 min del hotel). Al terminar, ~4:10 p.m., Uber de vuelta al centro: da tiempo para el sauna de las 5:45 p.m.',
         link: 'https://www.viator.com/tours/Queenstown/Shotover-River-Extreme-Jet-Boat-Ride-from-Queenstown/d407-5626SHOTOVER?pid=P00001955&uid=U00767249&mcid=58086&currency=USD',
       },
       {
@@ -942,7 +941,6 @@ export const TODO = [
   {
     city: 'Queenstown',
     items: [
-      'Cambiar el Shotover Jet del 20 al 18 dic y confirmar la hora',
       'Reservar Nevis Bungy & Swing — 1:20 p.m. (16 dic)',
       'Definir tiempo libre del 18 dic',
       'Reservar NZONE Skydive — mañana (17 dic)',
