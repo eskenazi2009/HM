@@ -1034,6 +1034,7 @@ export const OPCIONES = [
       ],
       brunch: [
         { name: 'The Boat Shed Cafe', note: 'Brunch a orillas del lago con vista a The Remarkables; cierra a las 3:00 p.m., reservar.' },
+        { name: 'Balls and Bangles', note: 'Bagels rellenos, donas y batidos para llevar, en el centro; casual y rápido.' },
       ],
       almuerzo: [
         { name: 'Ayrburn', note: 'Complejo de restaurantes, bares y viñedo junto a Arrowtown; cada lugar se reserva aparte.' },
