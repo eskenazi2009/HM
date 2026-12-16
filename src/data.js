@@ -520,7 +520,7 @@ export const DAYS = [
   },
   {
     month: 'DIC', num: '17', dow: 'Jue',
-    port: 'Queenstown', type: 'adventure', typeLabel: 'Adrenalina & naturaleza',
+    port: 'Queenstown → Milford Sound', type: 'adventure', typeLabel: 'Skydive & fiordos',
     mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.13257,168.75789&waypoints=-45.03122,168.65970&travelmode=driving',
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
@@ -533,8 +533,14 @@ export const DAYS = [
       },
       {
         name: 'Almuerzo', travel: true,
-        meetingTime: '~1:30 p.m.', meetingPlace: 'Centro de Queenstown', startEnd: '',
-        description: 'Almuerzo al volver del skydive, antes de salir hacia el sendero.',
+        meetingTime: '~12:40 p.m.', meetingPlace: 'Centro de Queenstown', startEnd: '',
+        description: 'Almuerzo rápido al volver del skydive (~12:30 p.m.), antes del pickup de Milford Sound a la 1:40 p.m. en el hotel.',
+      },
+      {
+        name: 'Milford Sound Flight and Cruise Tour',
+        operator: 'True South Flights · Reservado',
+        meetingTime: '1:40 p.m.', meetingPlace: 'Pickup en el Sofitel Queenstown', startEnd: '~4 h 30 min',
+        description: 'Vuelo escénico de ida y vuelta entre Queenstown y Milford Sound más el crucero por el fiordo, ~4 h 30 min. Pickup en el hotel a la 1:40 p.m. Operado por True South Flights desde su base en Frankton (Bldg 8, Suite 1B / 12 Hawthorne Drive). Confirmación 1833845847 · referencia BR-1451827093.',
       },
       {
         name: 'Lower Wye Creek Track',
@@ -667,20 +673,14 @@ export const DAYS = [
   },
   {
     month: 'DIC', num: '20', dow: 'Dom',
-    port: 'Milford Sound', type: 'adventure', typeLabel: 'Fiordos & lago',
-    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03247,168.65918&waypoints=-45.02487,168.74103&travelmode=driving',
+    port: 'Queenstown', type: 'adventure', typeLabel: 'Lago',
+    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03247,168.65918&travelmode=driving',
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
-        name: 'Milford Sound Flight and Cruise Tour',
-        operator: 'True South Flights · Reservado',
-        meetingTime: '8:00 a.m.', meetingPlace: 'True South Flights, 12 Hawthorne Drive, Frankton', startEnd: 'Hasta ~12:30 p.m. · ~4 h 30 min',
-        description: 'Vuelo escénico de ida y vuelta entre Queenstown y Milford Sound más el crucero por el fiordo, confirmado para las 8:00 a.m. (~4 h 30 min, hasta ~12:30 p.m.). La hora de pickup en el hotel no está confirmada: revisarla en la confirmación. Operado por True South Flights desde su base en Frankton (Bldg 8, Suite 1B / 12 Hawthorne Drive). Confirmación 1833845847 · referencia BR-1451827093.',
-      },
-      {
         name: 'Almuerzo', travel: true,
-        meetingTime: '~1:00 p.m.', meetingPlace: 'Centro de Queenstown', startEnd: '',
-        description: 'Almuerzo rápido al volver de Milford Sound (~12:30 p.m. en Frankton), antes del crucero de las 2:00 p.m.',
+        meetingTime: '~12:30 p.m.', meetingPlace: 'Centro de Queenstown', startEnd: '',
+        description: 'Almuerzo antes del crucero de las 2:00 p.m.',
       },
       {
         name: 'Lake Wakatipu Scenic Cruise (90 min)',
