@@ -521,14 +521,14 @@ export const DAYS = [
   {
     month: 'DIC', num: '17', dow: 'Jue',
     port: 'Queenstown → Milford Sound', type: 'adventure', typeLabel: 'Skydive & fiordos',
-    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.13257,168.75789&waypoints=-45.03122,168.65970&travelmode=driving',
+    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.02487,168.74103&waypoints=-45.03122,168.65970&travelmode=driving',
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
         name: 'NZONE Skydive — salto tándem',
         operator: 'NZONE Skydive · Reservado',
         meetingTime: '9:00 a.m.', meetingPlace: 'NZONE Shop, 35 Shotover Street (check-in 8:50 a.m.)', startEnd: 'Hasta 12:30 p.m. · 3 h 30 min',
-        description: '15,000ft Tandem Skydive, de 9:00 a.m. a 12:30 p.m. Check-in a las 8:50 a.m. en la tienda de NZONE (35 Shotover Street) y de ahí un shuttle gratuito a la zona de salto — no hacen pickup en el hotel. Confirmación 187669. Incluye traje completo, gafas, casco y guantes. Mandan un mensaje 30 minutos antes con el estado del clima; si no llega, llamar al +64 3 442 5867. Llevar ropa cómoda y zapatos cerrados; lentes de contacto o anteojos no son problema. Termina a las 12:30, así que da tiempo de sobra para el sendero de las 3:00 p.m.',
+        description: '15,000ft Tandem Skydive, de 9:00 a.m. a 12:30 p.m. Check-in a las 8:50 a.m. en la tienda de NZONE (35 Shotover Street) y de ahí un shuttle gratuito a la zona de salto — no hacen pickup en el hotel. Confirmación 187669. Incluye traje completo, gafas, casco y guantes. Mandan un mensaje 30 minutos antes con el estado del clima; si no llega, llamar al +64 3 442 5867. Llevar ropa cómoda y zapatos cerrados; lentes de contacto o anteojos no son problema. Termina a las 12:30, con tiempo para almorzar antes del pickup de Milford Sound a la 1:40 p.m.',
         link: 'https://www.nzoneskydive.co.nz/tandem-skydive/skydiving-in-queenstown/',
       },
       {
@@ -542,27 +542,20 @@ export const DAYS = [
         meetingTime: '1:40 p.m.', meetingPlace: 'Pickup en el Sofitel Queenstown', startEnd: '~4 h 30 min',
         description: 'Vuelo escénico de ida y vuelta entre Queenstown y Milford Sound más el crucero por el fiordo, ~4 h 30 min. Pickup en el hotel a la 1:40 p.m. Operado por True South Flights desde su base en Frankton (Bldg 8, Suite 1B / 12 Hawthorne Drive). Confirmación 1833845847 · referencia BR-1451827093.',
       },
-      {
-        name: 'Lower Wye Creek Track',
-        operator: 'Sendero DOC · gratuito',
-        meetingTime: '3:00 p.m.', meetingPlace: 'Wye Creek Carpark, SH6 (Kingston Road)', startEnd: '~4 h ida y vuelta',
-        description: 'Caminata por el Lower Wye Creek Track, en el Remarkables Conservation Area: ~4 horas ida y vuelta, saliendo a las 3:00 p.m. El trailhead está sobre la SH6 a ~20 minutos al sur de Queenstown, entrando por un portón del lado izquierdo yendo hacia Kingston; se puede manejar hasta el estacionamiento de pasto (con 4x4 se llega a uno más alto y se ahorran 15 min de subida). A unos 20 minutos aparece la primera cascada, luego un pasillo de tablones de ~200 m montado sobre la tubería de desvío pegada al acantilado, y el sendero termina en otra cascada y un helipuerto con vista al lago. Sendero gratuito del DOC, no requiere reserva. Plan B si está cerrado (revisar la página del DOC ese día): Sawpit Gully en Arrowtown, ~3 h, ver Opciones de Queenstown.',
-        link: 'https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/remarkables-conservation-area/things-to-do/lower-wye-creek-track/',
-      },
     ],
-    notes: 'Noche en Sofitel Queenstown Hotel & Spa. Empezando a las 3:00 p.m. el sendero termina cerca de las 7:00 p.m.; en diciembre en Queenstown hay luz hasta pasadas las 9:00 p.m., así que da de sobra. Llevar agua y calzado de trail.',
+    notes: 'Noche en Sofitel Queenstown Hotel & Spa.',
   },
   {
     month: 'DIC', num: '18', dow: 'Vie',
-    port: 'Queenstown', type: 'adventure', typeLabel: 'Jet boat & sauna',
+    port: 'Queenstown', type: 'adventure', typeLabel: 'Hike, jet boat & sauna',
     mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03115,168.65901&waypoints=-44.98713,168.67137&travelmode=driving',
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
-        name: 'Actividad por definir',
-        actionBadge: 'Por definir',
-        meetingTime: 'Mañana', meetingPlace: '', startEnd: '',
-        description: 'Mañana y mediodía libres por definir, antes de salir al Shotover Jet a las ~3:00 p.m. Opciones cercanas: Onsen Hot Pools (tina privada de 60 min sobre el cañón del Shotover), Ziptrek Ecotours (~3 h de tirolesas en el bosque, sale del centro) o la caminata de Queenstown Hill (2–3 h desde el pueblo).',
+        name: 'Hike — Ben Lomond Saddle',
+        operator: 'Sendero DOC · gratuito',
+        meetingTime: '~8:00 a.m.', meetingPlace: 'Skyline Gondola, Brecon Street (a pie del hotel)', startEnd: '~3–4 h ida y vuelta',
+        description: 'Subida al Ben Lomond Saddle, la mejor vista cerca del pueblo, ~3–4 horas ida y vuelta saliendo de la estación alta de la góndola (o ~1 h más subiendo a pie por el Tiki Trail). Solo hasta el saddle: la cumbre son 6–8 h y no da el tiempo. Estar de vuelta a más tardar a las 2:00 p.m. para almorzar y salir en Uber al Shotover Jet a las 3:00 p.m. Llevar agua, capas y calzado de trail.',
       },
       {
         name: 'Shotover River Extreme Jet Boat Ride',
@@ -942,7 +935,6 @@ export const TODO = [
     city: 'Queenstown',
     items: [
       'Reservar Nevis Bungy & Swing — 1:20 p.m. (16 dic)',
-      'Definir tiempo libre del 18 dic',
       'Reservar NZONE Skydive — mañana (17 dic)',
       'Reservar Lake Wakatipu cruise 2:00 p.m. (20 dic)',
       'Confirmar vuelo Auckland → Queenstown (15 dic)',
@@ -1068,6 +1060,7 @@ export const OPCIONES = [
       { name: 'Sauna u Onsen Hot Pools', note: 'Piscinas privadas de cedro con vista a los Alpes; se llena con mucha anticipación.' },
       { name: 'Sawpit Gully Trail (Arrowtown) · plan B de Lower Wye Creek', note: 'Circuito de ~3 h con subida constante en Arrowtown; plan B si Lower Wye Creek está cerrado.', link: 'https://www.queenstownnz.co.nz/listing/sawpit-gully-trail/2040/' },
       { name: 'Lake Alta Hike (The Remarkables)', note: 'Lago alpino a ~1.5 h ida y vuelta; ~45 min manejando por camino de montaña.' },
+      { name: 'Lower Wye Creek Track', note: 'Sendero de ~4 h con cascadas y pasarela sobre el acantilado; a ~20 min por la SH6.', link: 'https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/remarkables-conservation-area/things-to-do/lower-wye-creek-track/' },
       { name: 'Ben Lomond Saddle', note: 'Subida de 3–4 h ida y vuelta con la mejor vista cerca del pueblo; sale de la góndola.' },
     ],
   },
