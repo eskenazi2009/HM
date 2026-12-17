@@ -1167,5 +1167,6 @@ export const FAVORITOS = [
     { name: 'Pier · Steamer Wharf · 10/10', note: 'Frente al lago. La burger es 10/10; el resto, bien.' },
     { name: 'Sunfire · 10/10', note: 'Para brunch.' },
     { name: 'Soda · 10/10', note: 'Para cena.' },
+    { name: 'Goku · 11/10', note: 'Japonés. Pedimos el sukiyaki, parecido a un shabu shabu.' },
   ] },
 ]
