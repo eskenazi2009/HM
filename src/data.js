@@ -578,7 +578,7 @@ export const DAYS = [
   {
     month: 'DIC', num: '19', dow: 'Sáb',
     port: 'Glenorchy → Arrowtown', type: 'adventure', typeLabel: 'Cabalgata, Glenorchy y Arrowtown',
-    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03115,168.65901&waypoints=-44.80017,168.37191%7C-44.85152,168.38152%7C-45.02884,168.43857%7C-44.97013,168.82441%7C-44.94056,168.83508&travelmode=driving',
+    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03115,168.65901&waypoints=-44.80017,168.37191%7C-44.85152,168.38152%7C-45.02884,168.43857%7C-44.94056,168.83508&travelmode=driving',
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
@@ -610,18 +610,13 @@ export const DAYS = [
         description: 'A 19 min de Glenorchy, de camino a Queenstown. El mirador más famoso de la carretera, sobre el lago Wakatipu.',
       },
       {
-        name: 'Lake Hayes',
-        meetingTime: '12:55 p.m.', meetingPlace: 'Lake Hayes (Waiwhakaata), camino a Arrowtown', startEnd: '~15 min',
-        description: 'A 42 min de Bennett\'s Bluff. Parada para la foto de los reflejos de las montañas en el lago; queda a ~5 min de Ayrburn y a 8 min de Arrowtown.',
-      },
-      {
         name: 'Ayrburn — fotos en el jardín de Billy\'s',
-        meetingTime: '~1:15 p.m.', meetingPlace: 'Billy\'s, Ayrburn, Ayr Avenue (junto a Arrowtown)', startEnd: '~25 min',
-        description: 'A ~5 min de Lake Hayes, de camino a Arrowtown. Billy\'s es el restaurante de la casona histórica de Ayrburn, con un invernadero de vidrio y jardines: parada para fotos en el jardín. Parking gratis. De ahí son ~5 min a Arrowtown.',
+        meetingTime: '~1:00 p.m.', meetingPlace: 'Billy\'s, Ayrburn, Ayr Avenue (junto a Arrowtown)', startEnd: '~25 min',
+        description: 'A ~45 min de Bennett\'s Bluff, de camino a Arrowtown. Billy\'s es el restaurante de la casona histórica de Ayrburn, con un invernadero de vidrio y jardines: parada para fotos en el jardín. Parking gratis. De ahí son ~5 min a Arrowtown.',
       },
       {
         name: 'Arrowtown — brunch en Dishery y Buckingham Street',
-        meetingTime: '~1:45 p.m.', meetingPlace: 'Dishery, 4 Buckingham St, Arrowtown', startEnd: 'Hasta ~3:20 p.m.',
+        meetingTime: '~1:30 p.m.', meetingPlace: 'Dishery, 4 Buckingham St, Arrowtown', startEnd: 'Hasta ~3:20 p.m.',
         description: 'Brunch en Dishery (Dudley\'s Cottage Precinct, 4 Buckingham St): mesas afuera bajo una magnolia histórica, junto al Arrow River Reserve, y un salón muy luminoso. Menú de todo el día: huevos turcos con labneh de ajo negro, Village Benedict, French toast de matcha o burger de wagyu a la parrilla; buenos cócteles y DJs los fines de semana. Sábados de 8:00 a.m. a 6:00 p.m.; se puede reservar en su web. De paso, un sticky bun para llevar en Provisions (65 Buckingham St; cierra a las 4:00 p.m.). Después: Buckingham Street, el pueblo minero de la fiebre del oro con sus casas históricas, y caminar el pueblo.',
         link: 'https://www.dishery.co.nz/bookings',
       },
