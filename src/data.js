@@ -1169,5 +1169,6 @@ export const FAVORITOS = [
     { name: 'Sunfire · 10/10', note: 'Para brunch.' },
     { name: 'Soda · 10/10', note: 'Para cena.' },
     { name: 'Goku · 11/10', note: 'Japonés. Pedimos el sukiyaki, parecido a un shabu shabu.' },
+    { name: 'Ayrburn · Arrowtown', note: 'Para drinks y vinos, y fotos en los jardines.' },
   ] },
 ]
