@@ -685,14 +685,6 @@ export const DAYS = [
         meetingTime: '~3:15 p.m.', meetingPlace: 'Lake Tekapo → Sofitel Queenstown', startEnd: '~3 h',
         description: 'Por Lindis Pass, Cromwell y el Kawarau Gorge; llegada ~6:15–6:30 p.m. Mañana la salida al aeropuerto es a las 5:00 a.m.',
       },
-      {
-        name: 'Lake Wakatipu Scenic Cruise (90 min)',
-        operator: 'Viator · Million Dollar Cruise · Reservado',
-        actionBadge: 'Choca con el road trip',
-        meetingTime: '2:00 p.m.', meetingPlace: '50 Beach Street, waterfront, Queenstown', startEnd: 'Hasta 3:30 p.m. · 90 min',
-        description: 'Crucero escénico de 90 minutos por Lake Wakatipu, de 2:00 a 3:30 p.m., saliendo del muelle en 50 Beach Street. Confirmación 1833840517 · referencia BR-1451821679. Tiene cubierta al aire libre, cabina con calefacción y bar a bordo.',
-        link: 'https://www.viator.com/tours/Queenstown/Million-Dollar-Cruise/d407-71002P1?pid=P00001955&uid=U00767249&mcid=58086&currency=USD',
-      },
     ],
     notes: 'Noche en Sofitel Queenstown Hotel & Spa. Última noche en Queenstown — mañana salen temprano hacia Sídney.',
   },
@@ -941,7 +933,6 @@ export const TODO = [
     items: [
       'Reservar Nevis Bungy & Swing — 1:20 p.m. (16 dic)',
       'Reservar NZONE Skydive — mañana (17 dic)',
-      'Reservar Lake Wakatipu cruise 2:00 p.m. (20 dic)',
       'Confirmar vuelo Auckland → Queenstown (15 dic)',
     ],
   },
