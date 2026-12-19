@@ -577,8 +577,8 @@ export const DAYS = [
   },
   {
     month: 'DIC', num: '19', dow: 'Sáb',
-    port: 'Glenorchy → Arrowtown → Wanaka', type: 'adventure', typeLabel: 'Cabalgata y road trip',
-    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03115,168.65901&waypoints=-44.80017,168.37191%7C-44.85152,168.38152%7C-45.02884,168.43857%7C-44.97013,168.82441%7C-44.94056,168.83508%7C-44.88152,169.00338%7C-44.68324,169.18726%7C-44.69835,169.11756%7C-44.69402,169.13876&travelmode=driving',
+    port: 'Glenorchy → Arrowtown', type: 'adventure', typeLabel: 'Cabalgata, Glenorchy y Arrowtown',
+    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03115,168.65901&waypoints=-44.80017,168.37191%7C-44.85152,168.38152%7C-45.02884,168.43857%7C-44.97013,168.82441%7C-44.94056,168.83508&travelmode=driving',
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
@@ -626,65 +626,69 @@ export const DAYS = [
         link: 'https://www.dishery.co.nz/bookings',
       },
       {
-        name: 'Crown Range Road — lupinos',
-        meetingTime: '3:30 p.m.', meetingPlace: 'Crown Range Road (Arrowtown → Cardrona)', startEnd: '',
-        description: 'La carretera de montaña hacia Wanaka. En la subida suele haber lupinos, sobre todo amarillos. Parar solo en los miradores o donde haya espacio para orillarse, porque tiene muchas curvas.',
-      },
-      {
-        name: 'Cardrona Hotel',
-        meetingTime: '~4:30 p.m.', meetingPlace: 'Cardrona Valley Road, Cardrona', startEnd: '~30 min',
-        description: 'Pub histórico de 1863, de la época de la fiebre del oro. Tomar algo en el jardín; el menú del bar es desde las 11:00 a.m.',
-      },
-      {
-        name: 'Desvío a Albert Town — lupinos morados',
-        meetingTime: '~5:25 p.m.', meetingPlace: 'Albert Town, carretera hacia Lake Hawea', startEnd: '~25 min',
-        description: 'Lo primero al llegar a Wanaka: a 24 min del Cardrona Hotel. Las guías mencionan lupinos morados y rosados a la orilla del camino por Albert Town, rumbo a Lake Hawea. No hay un campo fijo: el municipio a veces los fumiga y los mejores campos suelen estar en terreno privado, así que verlos desde el camino y parar solo donde haya espacio. De ahí son ~10 min a That Wanaka Tree.',
-      },
-      {
-        name: 'That Wanaka Tree',
-        meetingTime: '~6:00 p.m.', meetingPlace: 'Roys Bay, orilla del lago Wanaka', startEnd: '~20 min',
-        description: 'El árbol solo dentro del lago, la foto más famosa de Wanaka. De ahí son 5 min en carro a Ardmore Street.',
-      },
-      {
-        name: 'Pasear por Ardmore Street',
-        meetingTime: '~6:25 p.m.', meetingPlace: 'Ardmore Street, Wanaka (frente al lago)', startEnd: '~1 h',
-        description: 'La calle principal de Wanaka, frente al lago, con tiendas, cafés y bares, y la orilla del lago con su playa de piedritas al lado. Estacionar por aquí una sola vez y caminar; Kika queda a pocas cuadras a pie.',
-      },
-      {
-        name: 'Cena — Kika',
-        actionBadge: 'Por reservar',
-        meetingTime: '7:30 p.m.', meetingPlace: '2 Dunmore St, Wanaka', startEnd: 'Hasta ~9:00 p.m. (cierra a las 9)',
-        description: 'Platos para compartir; «Casual Dining of the Year» de Cuisine. Cena todos los días de 5:30 a 9:00 p.m. No está claro si toma reservas: llamar al 03 443 6536 o revisar kika.nz. Ojo: tiene scampi, que es marisco.',
-        link: 'https://kika.nz',
-      },
-      {
         name: 'Cena — The Terrace by ROKI Collection',
         operator: 'ROKI Collection Queenstown · Reservado',
         meetingTime: '8:00 p.m.', meetingPlace: 'The Terrace Restaurant, hotel ROKI Collection Queenstown', startEnd: '',
         description: 'Mesa para 2 a nombre de Raymond Eskenazi, cambiada al sábado 19 a las 8:00 p.m. Reserva original #74NTLFUU5HF. Cancelar con al menos 24 horas de anticipación. La carta se inclina a los mariscos: pedir pescado o carnes y avisar al mesero que no comen mariscos ni cerdo.',
       },
-      {
-        name: 'Regreso a Queenstown', travel: true,
-        meetingTime: '~9:00 p.m.', meetingPlace: 'Wanaka → Sofitel Queenstown', startEnd: '~1 h 20 min',
-        description: 'Por la Crown Range, ~69 km: llegan hacia las 10:20 p.m. El atardecer es a las 9:27 p.m., así que buena parte de la Crown Range se cruza ya de noche. Es una carretera de montaña con muchas curvas: manejar con calma y sin alcohol.',
-      },
     ],
-    notes: 'Noche en Sofitel Queenstown Hotel & Spa. Día largo de carretera: ~4 h 30 min de manejo en total, con el regreso de noche por la Crown Range. Se maneja por la izquierda.',
+    notes: 'Noche en Sofitel Queenstown Hotel & Spa. De Arrowtown al hotel son ~25 min; la cena en ROKI es a las 8:00 p.m. Se maneja por la izquierda.',
   },
   {
     month: 'DIC', num: '20', dow: 'Dom',
-    port: 'Queenstown', type: 'adventure', typeLabel: 'Lago',
-    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03247,168.65918&travelmode=driving',
+    port: 'Wanaka → Lake Tekapo', type: 'adventure', typeLabel: 'Road trip',
+    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03115,168.65901&waypoints=-44.88152,169.00338%7C-44.69835,169.11756%7C-44.69402,169.13876%7C-44.68324,169.18726%7C-44.5890,169.6430%7C-44.1906,170.1392%7C-44.0036,170.4822&travelmode=driving',
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
-        name: 'Almuerzo', travel: true,
-        meetingTime: '~12:30 p.m.', meetingPlace: 'Centro de Queenstown', startEnd: '',
-        description: 'Almuerzo antes del crucero de las 2:00 p.m.',
+        name: 'Salida hacia Wanaka', travel: true,
+        meetingTime: '7:00 a.m.', meetingPlace: 'Sofitel Queenstown → Crown Range Road', startEnd: '~1 h 10 min a Wanaka',
+        description: 'Salir temprano: son ~7 horas de manejo en total en el día. La Crown Range es carretera de montaña con muchas curvas; parar solo en los miradores. En la subida suele haber lupinos.',
+      },
+      {
+        name: 'Cardrona Hotel',
+        meetingTime: '~7:50 a.m.', meetingPlace: 'Cardrona Valley Road, Cardrona', startEnd: '~10 min',
+        description: 'Pub histórico de 1863, de la fiebre del oro. A esa hora es solo parada de foto en la fachada.',
+      },
+      {
+        name: 'That Wanaka Tree',
+        meetingTime: '~8:20 a.m.', meetingPlace: 'Roys Bay, orilla del lago Wanaka', startEnd: '~20 min',
+        description: 'El árbol solo dentro del lago, la foto más famosa de Wanaka. De ahí son 5 min en carro a Ardmore Street.',
+      },
+      {
+        name: 'Wanaka — desayuno y Ardmore Street',
+        meetingTime: '~8:45 a.m.', meetingPlace: 'Ardmore Street, Wanaka (frente al lago)', startEnd: 'Hasta ~10:00 a.m.',
+        description: 'Desayuno y paseo corto por la calle principal, frente al lago. Opciones de café en Opciones de Queenstown (The Coffee Shack).',
+      },
+      {
+        name: 'Albert Town — lupinos morados',
+        meetingTime: '~10:10 a.m.', meetingPlace: 'Albert Town, carretera hacia Lake Hawea', startEnd: '~15 min',
+        description: 'De camino a la salida de Wanaka. Lupinos morados y rosados a la orilla del camino; no hay un campo fijo, verlos desde el camino.',
+      },
+      {
+        name: 'Lindis Pass',
+        meetingTime: '~11:30 a.m.', meetingPlace: 'Mirador de Lindis Pass, SH8', startEnd: '~10 min',
+        description: 'Paso de montaña entre Wanaka y el Mackenzie Country, con mirador a la orilla de la carretera.',
+      },
+      {
+        name: 'Lake Pukaki',
+        meetingTime: '~12:40 p.m.', meetingPlace: 'Mirador de Lake Pukaki, SH8', startEnd: '~15 min',
+        description: 'Lago turquesa con vista al Aoraki / Mt Cook si está despejado.',
+      },
+      {
+        name: 'Lake Tekapo',
+        meetingTime: '~1:20 p.m.', meetingPlace: 'Church of the Good Shepherd, Lake Tekapo', startEnd: 'Hasta ~3:15 p.m.',
+        description: 'Almuerzo en el pueblo, la iglesia de piedra frente al lago y los lupinos de la orilla. No salir después de las 3:30 p.m.',
+      },
+      {
+        name: 'Regreso a Queenstown', travel: true,
+        meetingTime: '~3:15 p.m.', meetingPlace: 'Lake Tekapo → Sofitel Queenstown', startEnd: '~3 h',
+        description: 'Por Lindis Pass, Cromwell y el Kawarau Gorge; llegada ~6:15–6:30 p.m. Mañana la salida al aeropuerto es a las 5:00 a.m.',
       },
       {
         name: 'Lake Wakatipu Scenic Cruise (90 min)',
         operator: 'Viator · Million Dollar Cruise · Reservado',
+        actionBadge: 'Choca con el road trip',
         meetingTime: '2:00 p.m.', meetingPlace: '50 Beach Street, waterfront, Queenstown', startEnd: 'Hasta 3:30 p.m. · 90 min',
         description: 'Crucero escénico de 90 minutos por Lake Wakatipu, de 2:00 a 3:30 p.m., saliendo del muelle en 50 Beach Street. Confirmación 1833840517 · referencia BR-1451821679. Tiene cubierta al aire libre, cabina con calefacción y bar a bordo.',
         link: 'https://www.viator.com/tours/Queenstown/Million-Dollar-Cruise/d407-71002P1?pid=P00001955&uid=U00767249&mcid=58086&currency=USD',
