@@ -666,9 +666,15 @@ export const DAYS = [
         description: 'Sashimi de salmón frente al lago turquesa, con vista al Aoraki / Mt Cook si está despejado. Confirmar el horario del domingo. Pedir solo salmón: evitar bandejas con camarón u otros mariscos.',
       },
       {
+        name: 'Kohan — japonés en Lake Tekapo',
+        actionBadge: 'Confirmar horario',
+        meetingTime: '~2:10 p.m.', meetingPlace: 'Kohan Restaurant, centro de Lake Tekapo (SH8)', startEnd: '~40 min',
+        description: 'Japonés con vista al lago, famoso por el salmon don con salmón de la zona. Confirmar en Google que abre el domingo y hasta qué hora sirve almuerzo: puede cerrar temprano en la tarde. Evitar tempura de camarón y platos con cerdo.',
+      },
+      {
         name: 'Lake Tekapo',
-        meetingTime: '~2:10 p.m.', meetingPlace: 'Church of the Good Shepherd, Lake Tekapo', startEnd: 'Hasta ~3:30 p.m.',
-        description: 'La iglesia de piedra frente al lago, los lupinos de la orilla y un café en el pueblo. No salir después de las 3:30 p.m.',
+        meetingTime: '~2:50 p.m.', meetingPlace: 'Church of the Good Shepherd, Lake Tekapo', startEnd: 'Hasta ~3:30 p.m.',
+        description: 'La iglesia de piedra frente al lago, y los lupinos de la orilla. No salir después de las 3:30 p.m.',
       },
       {
         name: 'Regreso a Queenstown', travel: true,
