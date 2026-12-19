@@ -552,10 +552,11 @@ export const DAYS = [
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
-        name: 'Hike — Ben Lomond Saddle',
-        operator: 'Sendero DOC · gratuito',
-        meetingTime: '~8:00 a.m.', meetingPlace: 'Skyline Gondola, Brecon Street (a pie del hotel)', startEnd: '~3–4 h ida y vuelta',
-        description: 'Subida al Ben Lomond Saddle, la mejor vista cerca del pueblo, ~3–4 horas ida y vuelta saliendo de la estación alta de la góndola (o ~1 h más subiendo a pie por el Tiki Trail). Solo hasta el saddle: la cumbre son 6–8 h y no da el tiempo. Estar de vuelta a más tardar a las 2:00 p.m. para almorzar y salir en Uber al Shotover Jet a las 3:00 p.m. Llevar agua, capas y calzado de trail.',
+        name: 'Hike — Sawpit Gully Track',
+        operator: 'Sendero gratuito',
+        meetingTime: '~8:00 a.m.', meetingPlace: 'Arrowtown (inicio junto al Arrow River, cerca de Buckingham St)', startEnd: '~3 h',
+        description: 'Circuito de ~3 horas con subida constante en Arrowtown, a ~25 min del hotel; ese día no hay carro de alquiler, así que ir en taxi o Uber. Estar de vuelta en Queenstown a más tardar a las 2:00 p.m. para almorzar y salir en Uber al Shotover Jet a las 3:00 p.m. Llevar agua, capas y calzado de trail.',
+        link: 'https://www.queenstownnz.co.nz/listing/sawpit-gully-trail/2040/',
       },
       {
         name: 'Shotover River Extreme Jet Boat Ride',
@@ -657,6 +658,12 @@ export const DAYS = [
         link: 'https://kika.nz',
       },
       {
+        name: 'Cena — The Terrace by ROKI Collection',
+        operator: 'ROKI Collection Queenstown · Reservado',
+        meetingTime: '8:00 p.m.', meetingPlace: 'The Terrace Restaurant, hotel ROKI Collection Queenstown', startEnd: '',
+        description: 'Mesa para 2 a nombre de Raymond Eskenazi, cambiada al sábado 19 a las 8:00 p.m. Reserva original #74NTLFUU5HF. Cancelar con al menos 24 horas de anticipación. La carta se inclina a los mariscos: pedir pescado o carnes y avisar al mesero que no comen mariscos ni cerdo.',
+      },
+      {
         name: 'Regreso a Queenstown', travel: true,
         meetingTime: '~9:00 p.m.', meetingPlace: 'Wanaka → Sofitel Queenstown', startEnd: '~1 h 20 min',
         description: 'Por la Crown Range, ~69 km: llegan hacia las 10:20 p.m. El atardecer es a las 9:27 p.m., así que buena parte de la Crown Range se cruza ya de noche. Es una carretera de montaña con muchas curvas: manejar con calma y sin alcohol.',
@@ -681,12 +688,6 @@ export const DAYS = [
         meetingTime: '2:00 p.m.', meetingPlace: '50 Beach Street, waterfront, Queenstown', startEnd: 'Hasta 3:30 p.m. · 90 min',
         description: 'Crucero escénico de 90 minutos por Lake Wakatipu, de 2:00 a 3:30 p.m., saliendo del muelle en 50 Beach Street. Confirmación 1833840517 · referencia BR-1451821679. Tiene cubierta al aire libre, cabina con calefacción y bar a bordo.',
         link: 'https://www.viator.com/tours/Queenstown/Million-Dollar-Cruise/d407-71002P1?pid=P00001955&uid=U00767249&mcid=58086&currency=USD',
-      },
-      {
-        name: 'Cena — The Terrace by ROKI Collection',
-        operator: 'ROKI Collection Queenstown · Reservado',
-        meetingTime: '8:15 p.m.', meetingPlace: 'The Terrace Restaurant, hotel ROKI Collection Queenstown', startEnd: '',
-        description: 'Mesa para 2 a nombre de Raymond Eskenazi. Reserva #74NTLFUU5HF. OJO: hay que cancelar al menos 24 horas antes, es decir antes de las 8:15 p.m. del sábado 19 de diciembre. La carta se inclina a los mariscos: pedir pescado o carnes y avisar al mesero que no comen mariscos ni cerdo.',
       },
     ],
     notes: 'Noche en Sofitel Queenstown Hotel & Spa. Última noche en Queenstown — mañana salen temprano hacia Sídney.',
@@ -1044,7 +1045,7 @@ export const OPCIONES = [
       ],
       cena: [
         { name: 'Sundays', note: 'Mediterráneo-italiano dentro de una iglesia de los años 30, en Frankton; cierra lunes y martes.' },
-        { name: 'Roki Collection', note: 'The Terrace reservado el 20 dic a las 8:15 p.m. (carta con muchos mariscos); Essence es alta cocina con dos estrellas Michelin.' },
+        { name: 'Roki Collection', note: 'The Terrace reservado el 19 dic a las 8:00 p.m. (carta con muchos mariscos); Essence es alta cocina con dos estrellas Michelin.' },
       ],
       bar: [
         { name: 'The Sundeck (rooftop)', note: 'Rooftop en pleno centro con cócteles y tapas mediterráneas; sin reserva.' },
