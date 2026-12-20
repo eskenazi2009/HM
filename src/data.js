@@ -43,12 +43,6 @@ export const DAYS = [
     weather: { i: '☀️', t: '24° / 13°', d: 'Primavera tardía: seco y soleado, con el viento del sureste («Cape Doctor»)' },
     activities: [
       {
-        name: "Hike Lion's Head",
-        meetingTime: '5:30 a.m.', meetingPlace: "Inicio del sendero, Signal Hill Road (parqueo de Lion's Head)", startEnd: '~2–3 h ida y vuelta',
-        description: 'Subida de unas 2–3 horas ida y vuelta, con vista a Table Mountain, Camps Bay y el Atlántico. No requiere reserva ni entrada. El último tramo tiene cadenas y escaleras de metal; hay una ruta alterna sin cadenas. Llevar agua, zapatos con buen agarre y una capa para el viento. OJO: el mismo día es el tour privado de Cape Point; hay que confirmar la hora de pickup para estar de vuelta en el hotel a tiempo.',
-        link: 'https://www.google.com/maps/search/?api=1&query=Lion%27s+Head+Trailhead+Cape+Town',
-      },
-      {
         name: 'Tour privado de día completo — Cape Point y Boulders Beach',
         operator: '&Beyond · Vehículo y guía privados',
         meetingTime: 'Día completo', meetingPlace: 'Pickup en el hotel', startEnd: '',
@@ -175,20 +169,8 @@ export const DAYS = [
         meetingTime: 'Al llegar', meetingPlace: 'City Lodge OR Tambo International Airport', startEnd: '1 noche',
         description: 'Habitación Standard con desayuno, dentro del aeropuerto. Una sola noche para conectar con el vuelo a Singapur del día siguiente.',
       },
-      {
-        name: 'Nine Yards',
-        operator: 'Parktown North · 167 Jan Smuts Avenue, esquina Chester Road',
-        meetingTime: '~5:00 p.m.', meetingPlace: '', startEnd: 'Abre hasta las 6:00 p.m.',
-        description: 'Precinto al aire libre abierto en 2026: nueve propiedades históricas unidas en un paseo peatonal entre bambú, con tiendas de diseño, galerías, cafés y restaurantes (Salvation Café, Platō Coffee, Ole Ole, Doppio Bistrot, Ti Amo Deli). Los listados dan horario de 7:00 a.m. a 6:00 p.m. todos los días, así que conviene salir del City Lodge hacia las 4:30 p.m.: son ~23 km (26 min sin tráfico, pero a esa hora es hora pico). Queda a 1 km de Marble (2–3 min en Uber) para seguir con el atardecer a las 6:46 p.m.',
-      },
-      {
-        name: 'Cena en Marble',
-        operator: 'Rosebank · Trumpet on Keyes, esquina Keyes y Jellicoe',
-        meetingTime: '8:30 p.m.', meetingPlace: 'Marble', startEnd: 'Reservado',
-        description: 'Reserva confirmada a las 8:30 p.m. Parrilla a la leña del chef David Higgs en la azotea del Keyes Art Mile. El atardecer es a las 6:46 p.m., antes de la cena: el bar de la azotea de Marble abre hasta las 10:00 p.m. sin reserva, así que se puede llegar desde Nine Yards (a 1 km) para ver el sol y quedarse a cenar. Regreso al City Lodge en Uber (~26 min); el Gautrain ya no opera a esa hora.',
-      },
     ],
-    notes: 'Noche en City Lodge OR Tambo, Johannesburgo. Regreso al hotel en Uber: el Gautrain deja de operar a las 8:30 p.m.',
+    notes: 'Noche en City Lodge OR Tambo, Johannesburgo.',
   },
   {
     month: 'DIC', num: '3', dow: 'Jue',
@@ -400,15 +382,13 @@ export const DAYS = [
   {
     month: 'DIC', num: '13', dow: 'Dom',
     port: 'Rotorua', type: 'adventure', typeLabel: 'Aventura',
-    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-38.10875,176.24180&destination=-38.17578,176.25323&waypoints=-38.05189,176.33803%7C-38.31539,176.37569&travelmode=driving',
+    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-38.10875,176.24180&destination=-38.17578,176.25323&waypoints=-38.35770,176.36900%7C-38.31539,176.37569&travelmode=driving',
     weather: { i: '🌦️', t: '21° / 12°', d: 'Verano templado: llueve ~1 de cada 3 días, lleva impermeable' },
     activities: [
       {
-        name: 'Jet Ski to Sacred Hot Pools on Lake Rotorua (Tandem)',
-        operator: 'Reservado',
-        meetingTime: '9:00 a.m.', meetingPlace: 'Lake Rotoiti – Okawa Bay Boat Ramp', startEnd: '',
-        mapLink: 'https://goo.gl/maps/5hx6RkK18pT5Crbw7',
-        description: 'Jet ski en tándem hacia las Sacred Hot Pools. El punto de encuentro (Lake Rotoiti – Okawa Bay Boat Ramp) está a aproximadamente 25 minutos en carro del hotel.',
+        name: 'Wai-O-Tapu Thermal Wonderland',
+        meetingTime: '10:15 a.m.', meetingPlace: 'Wai-O-Tapu Thermal Wonderland, 201 Waiotapu Loop Road', startEnd: 'Hasta ~12:30 p.m.',
+        description: 'Parque geotérmico a ~30 min al sur de Rotorua: salir del hotel a las 9:15 a.m. El géiser Lady Knox erupciona a las 10:15 a.m.; después, el recorrido a pie por las piscinas de colores y la Champagne Pool (~1.5 h). Queda a 5 min del trailhead de Rainbow Mountain.',
       },
       {
         name: 'Almuerzo', travel: true,
@@ -631,14 +611,14 @@ export const DAYS = [
   },
   {
     month: 'DIC', num: '20', dow: 'Dom',
-    port: 'Wanaka → Lake Tekapo', type: 'adventure', typeLabel: 'Road trip',
-    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03115,168.65901&waypoints=-44.69835,169.11756%7C-44.69402,169.13876%7C-44.68324,169.18726%7C-44.5890,169.6430%7C-44.1906,170.1392%7C-44.0036,170.4822&travelmode=driving',
+    port: 'Wanaka → Lake Pukaki', type: 'adventure', typeLabel: 'Road trip',
+    mapsUrl: 'https://www.google.com/maps/dir/?api=1&origin=-45.03115,168.65901&destination=-45.03115,168.65901&waypoints=-44.69835,169.11756%7C-44.69402,169.13876%7C-44.5890,169.6430%7C-44.1906,170.1392&travelmode=driving',
     weather: { i: '🌤️', t: '22° / 10°', d: 'Clima alpino y muy variable: mañanas frescas, tardes templadas; conviene ir por capas' },
     activities: [
       {
         name: 'Salida hacia Wanaka', travel: true,
         meetingTime: '6:30 a.m.', meetingPlace: 'Sofitel Queenstown → Crown Range Road', startEnd: '~1 h 05 min a Wanaka',
-        description: 'Salir temprano: son ~7 horas de manejo en total en el día. La Crown Range es carretera de montaña con muchas curvas; parar solo en los miradores. En la subida suele haber lupinos.',
+        description: 'Salir temprano: son ~6 horas de manejo en total en el día. La Crown Range es carretera de montaña con muchas curvas; parar solo en los miradores. En la subida suele haber lupinos.',
       },
       {
         name: 'That Wanaka Tree y Waterfall Creek Track',
@@ -651,35 +631,19 @@ export const DAYS = [
         description: 'Opciones: Big Fig o Federal Diner; café para llevar en The Coffee Shack. Evitar tocino y jamón.',
       },
       {
-        name: 'Albert Town — lupinos',
-        meetingTime: '~10:10 a.m.', meetingPlace: 'Albert Town, saliendo de Wanaka', startEnd: 'De pasada',
-        description: 'Lupinos morados y rosados a la orilla del camino, saliendo de Wanaka; no hay un campo fijo, verlos desde el camino.',
-      },
-      {
         name: 'Mirador de Lindis Pass',
         meetingTime: '~11:10 a.m.', meetingPlace: 'Lindis Pass, SH8', startEnd: '~10–15 min',
         description: 'Paso de montaña entre Wanaka y el Mackenzie Country, con mirador a la orilla de la carretera.',
       },
       {
-        name: 'Almuerzo — salmón fresco en Lake Pukaki',
+        name: 'Lake Pukaki — almuerzo en Mt Cook Alpine Salmon',
         meetingTime: '~12:45 p.m.', meetingPlace: 'Mt Cook Alpine Salmon, mirador de Lake Pukaki (SH8)', startEnd: '~45 min',
         description: 'Sashimi de salmón frente al lago turquesa, con vista al Aoraki / Mt Cook si está despejado. Confirmar el horario del domingo. Pedir solo salmón: evitar bandejas con camarón u otros mariscos.',
       },
       {
-        name: 'Kohan — japonés en Lake Tekapo',
-        actionBadge: 'Confirmar horario',
-        meetingTime: '~2:10 p.m.', meetingPlace: 'Kohan Restaurant, centro de Lake Tekapo (SH8)', startEnd: '~40 min',
-        description: 'Japonés con vista al lago, famoso por el salmon don con salmón de la zona. Confirmar en Google que abre el domingo y hasta qué hora sirve almuerzo: puede cerrar temprano en la tarde. Evitar tempura de camarón y platos con cerdo.',
-      },
-      {
-        name: 'Lake Tekapo',
-        meetingTime: '~2:50 p.m.', meetingPlace: 'Church of the Good Shepherd, Lake Tekapo', startEnd: 'Hasta ~3:30 p.m.',
-        description: 'La iglesia de piedra frente al lago, y los lupinos de la orilla. No salir después de las 3:30 p.m.',
-      },
-      {
         name: 'Regreso a Queenstown', travel: true,
-        meetingTime: '~3:30 p.m.', meetingPlace: 'Lake Tekapo → Sofitel Queenstown', startEnd: '~3 h',
-        description: 'Por Lindis Pass, Cromwell y el Kawarau Gorge, con parada corta por cerezas en un fruit stall de Cromwell; llegada ~6:45 p.m. Cena ligera y a dormir: mañana la salida al aeropuerto es a las 5:00 a.m.',
+        meetingTime: '~1:45 p.m.', meetingPlace: 'Lake Pukaki → Sofitel Queenstown', startEnd: '~2 h 45 min',
+        description: 'Por Lindis Pass, Cromwell y el Kawarau Gorge, con parada corta por cerezas en un fruit stall de Cromwell; llegada ~4:45 p.m. Cena ligera y a dormir: mañana la salida al aeropuerto es a las 5:00 a.m.',
       },
     ],
     notes: 'Noche en Sofitel Queenstown Hotel & Spa. Última noche en Queenstown — mañana salen temprano hacia Sídney.',
@@ -981,7 +945,7 @@ export const OPCIONES = [
       brunch: [],
       almuerzo: [],
       cena: [
-        { name: 'Marble', note: 'Reservado el 2 dic a las 8:30 p.m.: parrilla a la leña en azotea con vista al atardecer.' },
+        { name: 'Marble', note: 'Parrilla a la leña en azotea con vista al atardecer, en Rosebank.' },
       ],
       bar: [
         { name: 'Alto234', note: 'Bar al aire libre en el piso 57, el más alto de África; cobra entrada y depende del clima.' },
