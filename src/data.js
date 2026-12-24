@@ -783,10 +783,10 @@ export const DAYS = [
         description: "La acera peatonal es gratis y está abierta siempre. Desde Mrs Macquarie's Chair son ~10 min en Uber hasta The Rocks. Cruzar hasta la mitad y volver, o seguir hasta Milsons Point (~25 min) y regresar en Uber.",
       },
       {
-        name: 'Cena — restaurante pendiente',
-        actionBadge: 'Pendiente',
-        meetingTime: '8:45 p.m.', meetingPlace: 'Por decidir', startEnd: '',
-        description: 'Sushi E está cerrado el 25, así que el restaurante está por decidir. Nobu (Crown Barangaroo) sí abre el 25 para cenar; más ideas en Opciones de Sídney. En Navidad todo se llena: reservar cuanto antes. Ojo con los platos con mariscos y cerdo.',
+        name: 'Cena — Nobu Sydney',
+        operator: 'Nobu Sydney · Crown Sydney, Barangaroo · Reservado',
+        meetingTime: '8:30 p.m.', meetingPlace: 'Nobu Sydney, Crown Sydney, 1 Barangaroo Avenue', startEnd: 'Cena a la carta',
+        description: 'Mesa para 2 a nombre de Raymond Eskenazi, cena a la carta. Reserva #SNO-93VXZGJAGND6. Queda a ~15 min a pie o 5 min en Uber del Pier One. Pedir sushi, pescados y carnes: evitar pulpo, calamar, cangrejo y demás mariscos, y cerdo.',
       },
       {
         name: 'Tragos — JAM Record Bar',
@@ -1072,7 +1072,7 @@ export const OPCIONES = [
         { name: 'Ibushi (Prefecture 48)', note: 'Robata japonés con atún sobre arroz crujiente, estilo Paperfish; sin cerdo, pocos puestos.', link: 'https://p48.com.au/venues-ibushi/' },
       ],
       cena: [
-        { name: 'Nobu Sydney (Crown Barangaroo)', note: 'Japonés-peruano que abre el 25; plan B de Navidad, ojo con pulpo y calamar.', link: 'https://www.crownsydney.com.au/whats-on/christmas/offers/nobu' },
+        { name: 'Nobu Sydney (Crown Barangaroo)', note: 'Japonés-peruano en Crown Barangaroo; reservado el 25 dic a las 8:30 p.m., ojo con pulpo y calamar.', link: 'https://www.crownsydney.com.au/whats-on/christmas/offers/nobu' },
         { name: '6HEAD (The Rocks)', note: 'Steakhouse de wagyu frente a la bahía, a 10 min a pie del hotel; reservar.', link: 'https://6head.com.au/sydney-restaurant/' },
         { name: 'Grappa (The Rocks)', note: 'Italiano nuevo de pizza a la leña y pasta fresca, estilo Serafina, a 7 min a pie.', link: 'https://grappa.com.au/the-rocks-home' },
       ],
